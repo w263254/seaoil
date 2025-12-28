@@ -1,0 +1,11 @@
+Model Information:
+* title:	surveillance camera
+* source:	https://sketchfab.com/3d-models/surveillance-camera-cd2a7ca0211d4fc08acc88ce868c2f8f
+* author:	nameless (https://sketchfab.com/ivsn)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "surveillance camera" (https://sketchfab.com/3d-models/surveillance-camera-cd2a7ca0211d4fc08acc88ce868c2f8f) by nameless (https://sketchfab.com/ivsn) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
